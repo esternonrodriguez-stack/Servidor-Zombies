@@ -1,0 +1,1133 @@
+{
+  "comforts:sleeping_bag_light_blue": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:event/root": {
+    "criteria": {
+      "christmas": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_subaraki_grave": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:event/christmas": {
+    "criteria": {
+      "coded_trigger": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/stone": {
+    "criteria": {
+      "has_stone": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/end": {
+    "criteria": {
+      "has_end_brick": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_purple": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_pink": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_magenta": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_marble_wall": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/bamboo": {
+    "criteria": {
+      "has_bamboo": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_red": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_tombstone": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_tombstone": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_marble_stairs": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/deepslate": {
+    "criteria": {
+      "has_deepslate": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/ankh_of_prayer": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/tablet_of_guard": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_marble": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_white": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_gray": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:rope_and_nail": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_true_sight": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cracked_stone_bricks": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_grave_normal": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_cyan": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_marble_wall": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/dark_oak": {
+    "criteria": {
+      "has_dark_oak": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/book_of_oblivion": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_tombstone": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_marble": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_grave_simple": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/black_grave_original": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "crossbowverhaul:recipes/combat/bolt_explosive": {
+    "criteria": {
+      "has_blazepowder": "2026-12-14 20:44:38 +0000",
+      "has_bolt": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_light_gray": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_black": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_marble_slab": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_mercy": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/enchanted_grave_key": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/dark_marble": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/fishing_rod_of_misadventure": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/tablet_of_cupidity": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/spruce": {
+    "criteria": {
+      "has_spruce": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/impregnated_diamond": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_grave_normal": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_marble_wall": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_grave_simple": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/crimson": {
+    "criteria": {
+      "has_crimson": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/prismarine": {
+    "criteria": {
+      "has_qq": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/quartz": {
+    "criteria": {
+      "has_qq": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass_log": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_marble_stairs": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/book_of_magic_impregnation": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_gray": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/tablet_of_recall": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_grave_cross": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_cyan": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_purple": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_marble_wall": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/book_of_disenchantment": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/dust_of_frost": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/receptacle_of_familiar": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_green": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_light_blue": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "crossbowverhaul:recipes/combat/crossbow_netherite": {
+    "criteria": {
+      "has_crossbow": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/voodoo_poppet": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/acacia": {
+    "criteria": {
+      "has_acacia": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_magenta": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_green": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/dark_marble_stairs": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/bone_scepter": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_black": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_marble_stairs": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/jungle": {
+    "criteria": {
+      "has_jungle": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/black_subaraki_grave": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/oak": {
+    "criteria": {
+      "has_oak": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_grave_original": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_lime": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/dark_marble_wall": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass_sapling": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_subaraki_grave": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_reach": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_red": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/black_grave_normal": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_purification": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_orange": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/bone_needle": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_marble": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mekanism:root": {
+    "criteria": {
+      "automatic": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/black_grave_cross": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_blue": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/strange_scroll": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_white": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_marble_slab": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/mud_brick": {
+    "criteria": {
+      "has_qq": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/mangrove": {
+    "criteria": {
+      "has_mangrove": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_grave_simple": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/warped": {
+    "criteria": {
+      "has_warped": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_light_gray": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_knowledge": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_brown": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/metal": {
+    "criteria": {
+      "has_deepslate": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_grave_cross": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/black_tombstone": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_grave_simple": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/blackstone": {
+    "criteria": {
+      "has_blackstone": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_lightning_resistance": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_marble_slab": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_marble": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_grave_original": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/book_of_scribe": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "railways:root": {
+    "criteria": {
+      "0": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_pink": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/tablet_of_home": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_brown": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_marble_stairs": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/dark_marble_slab": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "crossbowverhaul:recipes/combat/bolt_netherite": {
+    "criteria": {
+      "has_feather": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/grave_plate": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_lime": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_yellow": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cobweb": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_grave_normal": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_tombstone": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_grave_cross": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/hedge": {
+    "criteria": {
+      "has_birch": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "explorerscompass:repair_explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_frost_resistance": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_grave_normal": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_aquatic_life": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/dust_of_vanishing": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_subaraki_grave": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "naturescompass:repair_natures_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_blue": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/book_of_soulbound": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/green_grave_original": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/nether": {
+    "criteria": {
+      "has_nether_brick": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/book_of_repairing": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_preservation": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/book_of_recycling": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/carmin_marble_slab": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/tablet_of_assistance": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/black_grave_simple": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_feather_fall": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:sleeping_bag_yellow": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "mcwfences:recipes/birch": {
+    "criteria": {
+      "has_birch": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/blue_grave_original": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/smoke_ball": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_grave_cross": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/scroll_of_unstable_intangibility": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/receptacle_capturable_type": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/white_subaraki_grave": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "comforts:hammock_orange": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "tombstone:recipes/strange_tablet": {
+    "criteria": {
+      "has_recipe": "2026-12-14 20:44:38 +0000"
+    },
+    "done": true
+  },
+  "undead_revamp2:theundeadchallenges": {
+    "criteria": {
+      "theundeadchallenges_0": "2026-12-14 20:44:39 +0000"
+    },
+    "done": true
+  },
+  "lootr:root": {
+    "criteria": {
+      "always_true": "2026-12-14 20:44:39 +0000"
+    },
+    "done": true
+  },
+  "cataclysm:root": {
+    "criteria": {
+      "custom_test_name": "2026-12-14 20:44:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:taiga": "2026-12-14 20:48:55 +0000",
+      "minecraft:forest": "2026-12-14 20:44:41 +0000"
+    },
+    "done": false
+  },
+  "tombstone:adventure/root": {
+    "criteria": {
+      "auto": "2026-12-14 20:44:41 +0000"
+    },
+    "done": true
+  },
+  "tacz:root": {
+    "criteria": {
+      "auto": "2026-12-14 20:44:41 +0000"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/root": {
+    "criteria": {
+      "grave_01": "2026-12-14 21:03:20 +0000"
+    },
+    "done": true
+  },
+  "mutantmonsters:root": {
+    "criteria": {
+      "killed_something": "2026-12-14 21:05:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-12-14 21:05:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:blaze": "2026-12-14 21:05:04 +0000",
+      "minecraft:pillager": "2026-12-14 21:05:04 +0000",
+      "minecraft:skeleton": "2026-12-14 21:05:04 +0000",
+      "minecraft:elder_guardian": "2026-12-14 21:05:04 +0000",
+      "minecraft:zoglin": "2026-12-14 21:05:04 +0000",
+      "minecraft:ravager": "2026-12-14 21:05:04 +0000",
+      "minecraft:ghast": "2026-12-14 21:05:04 +0000",
+      "minecraft:hoglin": "2026-12-14 21:05:04 +0000",
+      "minecraft:guardian": "2026-12-14 21:05:04 +0000",
+      "minecraft:vindicator": "2026-12-14 21:05:04 +0000",
+      "minecraft:magma_cube": "2026-12-14 21:05:04 +0000",
+      "minecraft:piglin_brute": "2026-12-14 21:05:04 +0000",
+      "minecraft:spider": "2026-12-14 21:05:04 +0000",
+      "minecraft:creeper": "2026-12-14 21:05:04 +0000",
+      "minecraft:wither": "2026-12-14 21:05:04 +0000",
+      "minecraft:evoker": "2026-12-14 21:05:04 +0000",
+      "minecraft:slime": "2026-12-14 21:05:04 +0000",
+      "quark:forgotten": "2026-12-14 21:05:04 +0000",
+      "minecraft:phantom": "2026-12-14 21:05:04 +0000",
+      "minecraft:zombified_piglin": "2026-12-14 21:05:04 +0000",
+      "minecraft:witch": "2026-12-14 21:05:04 +0000",
+      "minecraft:wither_skeleton": "2026-12-14 21:05:04 +0000",
+      "minecraft:husk": "2026-12-14 21:05:04 +0000",
+      "minecraft:ender_dragon": "2026-12-14 21:05:04 +0000",
+      "minecraft:shulker": "2026-12-14 21:05:04 +0000",
+      "minecraft:cave_spider": "2026-12-14 21:05:04 +0000",
+      "quark:wraith": "2026-12-14 21:05:04 +0000",
+      "minecraft:piglin": "2026-12-14 21:05:04 +0000",
+      "minecraft:enderman": "2026-12-14 21:05:04 +0000",
+      "minecraft:silverfish": "2026-12-14 21:05:04 +0000",
+      "minecraft:stray": "2026-12-14 21:05:04 +0000",
+      "minecraft:endermite": "2026-12-14 21:05:04 +0000",
+      "minecraft:vex": "2026-12-14 21:05:04 +0000",
+      "minecraft:zombie": "2026-12-14 21:05:04 +0000",
+      "quark:foxhound": "2026-12-14 21:05:04 +0000",
+      "minecraft:drowned": "2026-12-14 21:05:04 +0000",
+      "minecraft:zombie_villager": "2026-12-14 21:05:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "bread": "2026-12-14 21:08:53 +0000"
+    },
+    "done": false
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-12-14 21:08:53 +0000"
+    },
+    "done": true
+  },
+  "new_slab_variants:recipes/building_blocks/deepslate_slab": {
+    "criteria": {
+      "has_deepslate": "2026-12-14 21:10:51 +0000"
+    },
+    "done": true
+  },
+  "tacz:craft_first_gun": {
+    "criteria": {
+      "obtain": "2026-12-14 21:12:37 +0000"
+    },
+    "done": true
+  },
+  "lootr:1chest": {
+    "criteria": {
+      "opened_chest": "2026-12-14 21:31:46 +0000"
+    },
+    "done": true
+  },
+  "new_slab_variants:recipes/building_blocks/cracked_stone_bricks_slab": {
+    "criteria": {
+      "has_cracked_stone_bricks": "2026-12-14 21:31:52 +0000"
+    },
+    "done": true
+  },
+  "lootr:social": {
+    "criteria": {
+      "opened_chest": "2026-12-14 21:31:46 +0000"
+    },
+    "done": false
+  },
+  "tacz:times_changed": {
+    "criteria": {
+      "kill": "2026-12-14 21:25:06 +0000"
+    },
+    "done": true
+  },
+  "tombstone:adventure/neighborhood_brawl": {
+    "criteria": {
+      "coded_trigger": "2026-12-14 21:29:36 +0000"
+    },
+    "done": true
+  },
+  "new_slab_variants:recipes/building_blocks/oak_log_slab": {
+    "criteria": {
+      "has_oak_log": "2026-12-14 21:31:01 +0000"
+    },
+    "done": true
+  },
+  "tombstone:adventure/crime_in_town": {
+    "criteria": {
+      "coded_trigger": "2026-12-14 21:29:36 +0000"
+    },
+    "done": true
+  },
+  "immersive_weathering:immersive_weathering/dirts": {
+    "criteria": {
+      "dirt": "2026-12-14 21:34:25 +0000"
+    },
+    "done": false
+  },
+  "tombstone:adventure/first_knowledge": {
+    "criteria": {
+      "coded_trigger": "2026-12-14 21:29:36 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

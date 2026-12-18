@@ -1,0 +1,270 @@
+{
+  "item": "electric_paddle",
+  "chance": 0.005,
+  "loot_tables": [
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/spawn_bonus_chest",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/end_city_treasure",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/simple_dungeon",
+      "cachedString": "minecraft:chests/simple_dungeon",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_weaponsmith",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_toolsmith",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_armorer",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_cartographer",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_mason",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_shepherd",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_butcher",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_fletcher",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_fisher",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_tannery",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_temple",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_desert_house",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_plains_house",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_taiga_house",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_snowy_house",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/village/village_savanna_house",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/abandoned_mineshaft",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/nether_bridge",
+      "cachedString": "minecraft:chests/nether_bridge",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/stronghold_library",
+      "cachedString": "minecraft:chests/stronghold_library",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/stronghold_crossing",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/stronghold_corridor",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/desert_pyramid",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/jungle_temple",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/jungle_temple_dispenser",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/igloo_chest",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/woodland_mansion",
+      "cachedString": "minecraft:chests/woodland_mansion",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/underwater_ruin_small",
+      "cachedString": "minecraft:chests/underwater_ruin_small",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/underwater_ruin_big",
+      "cachedString": "minecraft:chests/underwater_ruin_big",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/buried_treasure",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/shipwreck_map",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/shipwreck_supply",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/shipwreck_treasure",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/pillager_outpost",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/bastion_treasure",
+      "cachedString": "minecraft:chests/bastion_treasure",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/bastion_other",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/bastion_bridge",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/bastion_hoglin_stable",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/ancient_city",
+      "cachedString": "minecraft:chests/ancient_city",
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/ancient_city_ice_box",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "chests/ruined_portal",
+      "cachedString": null,
+      "serializedStringBytes": null
+    },
+    {
+      "f_135804_": "minecraft",
+      "f_135805_": "gameplay/cat_morning_gift",
+      "cachedString": null,
+      "serializedStringBytes": null
+    }
+  ]
+}
